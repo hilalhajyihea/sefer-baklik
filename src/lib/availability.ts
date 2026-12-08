@@ -586,7 +586,7 @@ export async function bookConsecutiveAppointments(input: {
   };
 }
 
-export function upcomingDateKeys(days = 14): string[] {
+export function upcomingDateKeys(days = 17): string[] {
   const keys: string[] = [];
   const todayKey = toDateKey();
   for (let i = 0; i < days; i++) {

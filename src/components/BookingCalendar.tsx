@@ -37,7 +37,7 @@ export function BookingCalendar({
   const dates = useMemo(() => {
     const list: { key: string; label: string }[] = [];
     const todayKey = toDateKey();
-    for (let i = 0; i < 14; i++) {
+    for (let i = 0; i < 17; i++) {
       const noon = combineDateAndTime(todayKey, "12:00");
       const d = new Date(noon.getTime() + i * 24 * 60 * 60 * 1000);
       const key = toDateKey(d);
